@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    
+  </head>
+  <body>
+    <p>Welcome! This is my Home Page!/p>
+    <ul>
+      <li>list thing</li>
+      <li>list thing 2</li>
+    </ul>
+  </body>
+</html>
